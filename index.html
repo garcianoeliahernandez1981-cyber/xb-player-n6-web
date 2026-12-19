@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Presentación del proyecto XB Player N6: una propuesta de aplicación de streaming de juegos para PlayStation 4.">
+  <meta name="theme-color" content="#10131b">
+  <title>XB Player N6 | Proyecto para PS4</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="XB Player N6, inicio">
+      <span class="brand-mark">XB</span><span>XB PLAYER <b>N6</b></span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a href="#proyecto">Proyecto</a>
+      <a href="#funciones">Objetivos</a>
+      <a href="#estado">Estado</a>
+      <a class="nav-cta" href="#contacto">Contacto</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <p class="eyebrow">PROYECTO INDEPENDIENTE · PLAYSTATION 4</p>
+        <h1>Tu biblioteca de juego.<br><span>Una nueva forma de conectar.</span></h1>
+        <p class="hero-copy">XB Player N6 es un proyecto en desarrollo que explora una experiencia de streaming de videojuegos en PS4. Esta web presenta sus objetivos y el estado actual de la base técnica.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#proyecto">Conocer el proyecto</a>
+          <a class="button secondary" href="#estado">Ver estado</a>
+        </div>
+        <p class="notice">Proyecto independiente y no afiliado, patrocinado ni respaldado por Sony, Microsoft o Xbox.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="console-card">
+          <div class="console-top"><span></span><span></span><span></span></div>
+          <div class="console-logo">XB<span>PLAYER</span></div>
+          <div class="console-sub">NATIVE PROJECT · N6</div>
+          <div class="console-line"></div>
+          <div class="console-pills"><i></i><i></i><i></i></div>
+        </div>
+        <div class="floating-chip">PS4 · N6</div>
+      </div>
+    </section>
+
+    <section class="section" id="proyecto">
+      <div class="section-heading">
+        <p class="eyebrow">01 / DESCRIPCIÓN</p>
+        <h2>Un proyecto en construcción</h2>
+      </div>
+      <div class="two-col">
+        <p class="lead">El objetivo de XB Player N6 es desarrollar una aplicación orientada a PlayStation 4, con una interfaz clara y una arquitectura preparada para futuras integraciones de streaming.</p>
+        <p>La base técnica actual contiene componentes C++17, contratos de arquitectura, pruebas automatizadas y documentación. Todavía no representa una aplicación PS4 terminada: la integración con el SDK oficial, los servicios externos y el hardware debe realizarse y validarse por separado.</p>
+      </div>
+    </section>
+
+    <section class="section feature-section" id="funciones">
+      <div class="section-heading">
+        <p class="eyebrow">02 / OBJETIVOS TÉCNICOS</p>
+        <h2>Qué buscamos desarrollar</h2>
+        <p class="section-intro">Estas son metas del proyecto, no funciones que ya estén disponibles.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-icon">◉</span><h3>Streaming de juegos</h3><p>Investigar una arquitectura para sesiones de juego transmitidas por red, su estabilidad y adaptación a distintas condiciones de conexión.</p><span class="tag">Objetivo</span></article>
+        <article class="feature-card"><span class="feature-icon">⌘</span><h3>Control</h3><p>Diseñar la integración de controles compatibles con PS4, su mapeo y la navegación de la interfaz.</p><span class="tag">Objetivo</span></article>
+        <article class="feature-card"><span class="feature-icon">▤</span><h3>Biblioteca e interfaz</h3><p>Crear pantallas para biblioteca, sesiones, ajustes y diagnóstico, con una experiencia simple y consistente.</p><span class="tag">Objetivo</span></article>
+        <article class="feature-card"><span class="feature-icon">⌁</span><h3>Rendimiento y diagnóstico</h3><p>Medir tiempos de cuadro, colas de video, latencia y estabilidad para orientar futuras optimizaciones.</p><span class="tag">Base técnica</span></article>
+      </div>
+    </section>
+
+    <section class="section status-section" id="estado">
+      <div class="section-heading">
+        <p class="eyebrow">03 / ESTADO DEL DESARROLLO</p>
+        <h2>Base técnica N6 · V58</h2>
+      </div>
+      <div class="status-panel">
+        <div>
+          <span class="status-label"><span class="status-dot"></span> Prototipo de arquitectura</span>
+          <h3>Componentes portables y pruebas automatizadas</h3>
+          <p>La versión V58 incorpora contratos y componentes de soporte para gestión de sesiones, colas de cuadros de video, planificación de presupuesto de memoria y métricas de rendimiento.</p>
+        </div>
+        <ul class="status-list">
+          <li><span>Base C++17</span><b>Incluida</b></li>
+          <li><span>Pruebas automatizadas</span><b>Incluidas</b></li>
+          <li><span>SDK oficial de PS4</span><b>Pendiente</b></li>
+          <li><span>Compilación PKG para PS4</span><b>Pendiente</b></li>
+          <li><span>Pruebas en consola real</span><b>Pendientes</b></li>
+          <li><span>Servicios Cloud / Remote Play</span><b>Por integrar y validar</b></li>
+        </ul>
+      </div>
+      <p class="small-note">La V58 no es un PKG instalable ni incluye un backend Orbis/GNM real. La compatibilidad y el rendimiento en consola no se consideran confirmados hasta contar con herramientas autorizadas y pruebas en hardware.</p>
+    </section>
+
+    <section class="section roadmap-section">
+      <div class="section-heading">
+        <p class="eyebrow">04 / PRÓXIMOS PASOS</p>
+        <h2>Desarrollo responsable</h2>
+      </div>
+      <ol class="roadmap">
+        <li><span>01</span><div><h3>Revisar requisitos oficiales</h3><p>Consultar el programa PlayStation Partners y los requisitos de acceso al SDK.</p></div></li>
+        <li><span>02</span><div><h3>Preparar la integración</h3><p>Adaptar los módulos mediante interfaces documentadas, sin simular APIs propietarias.</p></div></li>
+        <li><span>03</span><div><h3>Compilar y probar</h3><p>Validar la aplicación en el entorno autorizado y en hardware compatible.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <p class="eyebrow">05 / CONTACTO</p>
+      <h2>XB Player N6</h2>
+      <p>Proyecto independiente en etapa de desarrollo.</p>
+      <p class="contact-placeholder">Añadí aquí un correo de contacto del proyecto cuando tengas uno destinado a consultas públicas.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#inicio"><span class="brand-mark">XB</span><span>XB PLAYER <b>N6</b></span></a>
+    <p>© <span id="year"></span> XB Player N6 · Proyecto independiente.</p>
+    <p class="footer-disclaimer">PlayStation es una marca de Sony Interactive Entertainment. Xbox y Microsoft son marcas de sus respectivos propietarios. Este proyecto no está afiliado a esas compañías.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
